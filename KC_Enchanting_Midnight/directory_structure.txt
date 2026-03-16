@@ -1,0 +1,14 @@
+Folder PATH listing
+Volume serial number is 5E77-8ED6
+C:\PROGRAM FILES (X86)\WORLD OF WARCRAFT\_RETAIL_\INTERFACE\ADDONS\KC_ENCHANTING_MIDNIGHT
+|   directory_structure.txt
+|   files.bat
+|   Init.lua
+|   KC_Enchanting_Midnight.toc
+|   
+\---Data
+        Conversions.lua
+        Materials.lua
+        Recipes.lua
+        Trainers.lua
+        

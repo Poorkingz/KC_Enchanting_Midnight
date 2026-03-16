@@ -1,0 +1,17 @@
+## Interface: 120001
+## Title: KC Enchanting - Midnight
+## Notes: Midnight Enchanting data for KnowledgeCraft
+## Author: PoorKingz
+## Version: 1.0.0
+## Dependencies: AIOS, KnowledgeCraft
+
+# Data files (load order matters!)
+Data\Materials.lua
+Data\Recipes.lua
+Data\Trainers.lua
+Data\Vendors.lua
+Data\Conversions.lua
+Data\Knowledge.lua
+
+# Registration (must be LAST)
+Init.lua
